@@ -1,0 +1,5 @@
+{
+  "name": "Trình Tạo Ảnh Trung Thu (Pro)",
+  "description": "Một ứng dụng web cho phép người dùng tải lên một ảnh chân dung và tạo ra 10 ảnh nghệ thuật theo chủ đề Tết Trung Thu, giữ nguyên đặc điểm khuôn mặt và kiểu tóc. Người dùng có thể tùy chỉnh bối cảnh, trang phục, tư thế và tỷ lệ khung hình.",
+  "requestFramePermissions": []
+}
